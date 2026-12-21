@@ -1,0 +1,25 @@
+{
+  "name": "obsidian-kb",
+  "displayName": "Obsidian Knowledge Base",
+  "version": "1.0.0",
+  "description": "Attach your local Obsidian vault as Antigravity's persistent global context layer (profile, collaboration rules, project map, and infrastructure quick-reference) with free Cloudflare R2 + Remotely Save multi-device E2EE sync.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "jolin1314joker",
+    "url": "https://github.com/jolin1314joker"
+  },
+  "homepage": "https://github.com/jolin1314joker/agy-obsidian-kb",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jolin1314joker/agy-obsidian-kb"
+  },
+  "license": "MITNC-1.0",
+  "keywords": [
+    "antigravity",
+    "obsidian",
+    "knowledge-base",
+    "cloudflare-r2",
+    "context",
+    "productivity"
+  ]
+}

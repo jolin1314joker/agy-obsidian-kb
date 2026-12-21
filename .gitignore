@@ -1,0 +1,10 @@
+# Local private rules (NEVER commit real credentials or personal profile)
+rules/AGENTS.md
+rules/*.local.md
+rules/*.private.md
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
