@@ -40,5 +40,7 @@
   - Access Key ID：`YOUR_R2_ACCESS_KEY_ID`
   - Secret Access Key：`YOUR_R2_SECRET_ACCESS_KEY`
 
-## 6. 知识库联动规则
-- 当对话中新增或变更项目、服务器、域名、账号或偏好时，主动同步更新 `YOUR_OBSIDIAN_VAULT_PATH` 中对应的 Markdown 文档，并视情况更新本文件。
+## 6. 知识库与仓库收尾规则（先询问，确认后再执行）
+- **禁止中途频繁写入**：在任务推进、调试或分步修改过程中，不要擅自写入 Obsidian 知识库或提交/推送 Git 仓库。
+- **收尾先询问**：当判断整个项目或阶段任务已经完成时，在回复末尾简短询问是否需要执行收尾工作（沉淀至 `YOUR_OBSIDIAN_VAULT_PATH`、按规范整理 README / 上传 GitHub 仓库）。
+- **确认后再统一执行**：仅在用户明确确认后，再一次性更新 Obsidian 文档、日志及仓库。
